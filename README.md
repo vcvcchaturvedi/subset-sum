@@ -22,6 +22,7 @@ Next it starts with right and bottom most element (7) as initial sum and adds ch
 If the sum at any point is greater or moving left and top doesn't give a solution for current last element (in this example 7), we will move upwards in the row of the last element if there is possibility (example we will take sum=6) and proceed as per step 2, otherwise we will move one column to left and take it's last non zero element and proceed again as per step 2.
 
 For the initial step I am taking the target as (totalSum-target) if (totalSum-target) is lesser than target and then excluding the elements from input array of the resulting subset found to give the remaining subset which would be the final answer. For example if I have input = [1,2,4,7,11] and target = [15], so totalSum (sum of all elements of input) = 25 and totalSum-target = 10 which is lesser than target so I will take newTarget = 10 and find equaivalent subset = [1,2,7] and then remove these from input to get final subset as [4,11].
+  
   2. The index-final.js file is AI modified version file of index.js
 
   The index.js works extremely fast on hard smaller instances but fails with maxheapmemory/takes time on larger instances. The index-final.js file works fast on large instances but takes time on smaller instances.
